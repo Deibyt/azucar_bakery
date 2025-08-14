@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Azucár Bakery · Repostería Artesanal</title>
+  <meta name="description" content="Panadería y repostería artesanal. Tortas, galletas, panes y más. Ordena hoy." />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">
+        <span class="brand-dot"></span>
+        <span class="brand-name">Azucár<span class="brand-accent">Bakery</span></span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" aria-label="Principal">
+        <ul class="nav-list">
+          <li><a href="#home">Inicio</a></li>
+          <li><a href="#about">Nosotros</a></li>
+          <li><a href="#specials">Menú</a></li>
+          <li><a href="#contact">Contacto</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <main id="home" class="hero">
+    <div class="container hero-grid">
+      <section class="hero-copy">
+        <h1>La tarta perfecta<br/> ¡cada día!</h1>
+        <p>
+          AZÚCAR: el arte de endulzar tu día. Deliciosos y frescos postres para tus
+          antojos y eventos. ¡Envíanos un mensaje y te atenderemos con gusto!
+        </p>
+        <div class="cta-row">
+          <a href="#about" class="btn btn--accent">Conocer más</a>
+        </div>
+
+        <div class="dots" role="tablist" aria-label="Hero slides">
+          <button class="dot is-active" data-slide="0" aria-selected="true" role="tab" aria-controls="slide-1"><span class="sr">1</span></button>
+          <button class="dot" data-slide="1" aria-selected="false" role="tab" aria-controls="slide-2"><span class="sr">2</span></button>
+          <button class="dot" data-slide="2" aria-selected="false" role="tab" aria-controls="slide-3"><span class="sr">3</span></button>
+          <button class="dot" data-slide="3" aria-selected="false" role="tab" aria-controls="slide-4"><span class="sr">4</span></button>
+        </div>
+      </section>
+
+      <section class="hero-visual" aria-live="polite">
+        <!-- Coloca tus imágenes en /assets/img y actualiza los src -->
+        <figure class="slide is-active" id="slide-1">
+          <img src="assets/img/pastel_de_boda.png" alt="Pastel de bodas" />
+        </figure>
+        <figure class="slide" id="slide-2">
+          <img src="assets/img/vaso_de_gelatinas.png" alt="Vaso de gelatinas" />
+        </figure>
+        <figure class="slide" id="slide-3">
+          <img src="assets/img/pastel_oreo.png" alt="Pastel oreo" />
+        </figure>
+        <figure class="slide" id="slide-4">
+          <img src="assets/img/pastel_rock.png" alt="Pastel temático rock con figuras y rosas" />
+        </figure>
+      </section>
+    </div>
+  </main>
+
+  
+
+  <!-- ===== Specials ===== -->
+  <section id="specials" class="section">
+    <div class="container">
+      <h2 class="section-title">Especialidades</h2>
+      <p class="muted center">Disfruta nuestras deliciosas opciones.</p>
+
+      <div class="cards-grid">
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"></circle>
+              <circle cx="8" cy="10" r="1.2" fill="#fff"></circle>
+              <circle cx="12" cy="14" r="1.2" fill="#fff"></circle>
+              <circle cx="16" cy="9" r="1.2" fill="#fff"></circle>
+            </svg>
+          </div>
+          <h3>Gelatinas mosaico</h3>
+          <p class="muted">En todos los tamaños y sabores: 🍓🍑🍒🍉🥭</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true">
+              <path d="M12 2c1.1 0 2 .9 2 2 0 .62-.46 1.53-1.38 2.73-.3.39-.94.39-1.24 0C10.46 5.53 10 4.62 10 4c0-1.1.9-2 2-2zM4 14v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-6H4zm16-2H4V9a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3z"/>
+            </svg>
+          </div>
+          <h3>Tres leches tradicional</h3>
+          <p class="muted">Clásico, húmedo y esponjoso.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true">
+              <path d="M2 12l2-2h16l2 2-2 2H4l-2-2zm3 3h14v3a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-3z"/>
+            </svg>
+          </div>
+          <h3>Tres leches mocca</h3>
+          <p class="muted">Toque de café para los amantes del sabor.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"></circle>
+              <circle cx="8" cy="10" r="1.2" fill="#fff"></circle>
+              <circle cx="12" cy="14" r="1.2" fill="#fff"></circle>
+              <circle cx="16" cy="9" r="1.2" fill="#fff"></circle>
+            </svg>
+          </div>
+          <h3>Tiramisú</h3>
+          <p class="muted">Suave crema y bizcocho con café.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true">
+              <path d="M3 20h18v-2H3v2zm2-4h14l-2-10H7L5 16zm8-12h-2l-1 2h4l-1-2z"/>
+            </svg>
+          </div>
+          <h3>Mil hojas</h3>
+          <p class="muted">Capas crujientes con relleno cremoso.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"></circle>
+              <circle cx="8" cy="10" r="1.2" fill="#fff"></circle>
+              <circle cx="12" cy="14" r="1.2" fill="#fff"></circle>
+              <circle cx="16" cy="9" r="1.2" fill="#fff"></circle>
+            </svg>
+          </div>
+          <h3>Tartaletas</h3>
+          <p class="muted">Frutas frescas y rellenos artesanales.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true">
+              <path d="M12 2c1.1 0 2 .9 2 2 0 .62-.46 1.53-1.38 2.73-.3.39-.94.39-1.24 0C10.46 5.53 10 4.62 10 4c0-1.1.9-2 2-2zM4 14v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-6H4zm16-2H4V9a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3z"/>
+            </svg>
+          </div>
+          <h3>Bavarois</h3>
+          <p class="muted">Textura delicada y sabor elegante.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true">
+              <path d="M2 12l2-2h16l2 2-2 2H4l-2-2zm3 3h14v3a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-3z"/>
+            </svg>
+          </div>
+          <h3>Besos de ángel</h3>
+          <p class="muted">Dulces, ligeros y encantadores.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true">
+              <path d="M12 2c1.1 0 2 .9 2 2 0 .62-.46 1.53-1.38 2.73-.3.39-.94.39-1.24 0C10.46 5.53 10 4.62 10 4c0-1.1.9-2 2-2zM4 14v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-6H4zm16-2H4V9a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3z"/>
+            </svg>
+          </div>
+          <h3>Doble relleno</h3>
+          <p class="muted">Generosas capas de sabor.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"></circle>
+              <circle cx="8" cy="10" r="1.2" fill="#fff"></circle>
+              <circle cx="12" cy="14" r="1.2" fill="#fff"></circle>
+              <circle cx="16" cy="9" r="1.2" fill="#fff"></circle>
+            </svg>
+          </div>
+          <h3>Selva negra</h3>
+          <p class="muted">Chocolate, cerezas y crema.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true">
+              <path d="M3 20h18v-2H3v2zm2-4h14l-2-10H7L5 16zm8-12h-2l-1 2h4l-1-2z"/>
+            </svg>
+          </div>
+          <h3>Brazos de reina</h3>
+          <p class="muted">Enrollado suave con relleno.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true">
+              <path d="M12 2c1.1 0 2 .9 2 2 0 .62-.46 1.53-1.38 2.73-.3.39-.94.39-1.24 0C10.46 5.53 10 4.62 10 4c0-1.1.9-2 2-2zM4 14v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-6H4zm16-2H4V9a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3z"/>
+            </svg>
+          </div>
+          <h3>Chocoflan</h3>
+          <p class="muted">La combinación perfecta de flan y chocolate.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== About ===== -->
+  <section id="about" class="section about">
+    <div class="container about-grid">
+      <div class="about-media">
+        <img src="assets/img/postre_de_frutas.png" alt="Postre de frutas" />
+      </div>
+      <div class="about-copy">
+        <h2>Sobre Azucár Bakery</h2>
+        <p class="muted">Somos una panadería de barrio con corazón. Usamos ingredientes de origen local y recetas familiares para crear productos que te harán sonreír.</p>
+        <ul class="checks">
+          <li>Ingredientes frescos y de temporada</li>
+          <li>Pedidos personalizados</li>
+          <li>Entrega a domicilio</li>
+        </ul>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact (merged) ===== -->
+  <section id="contact" class="section">
+    <div class="container contact-grid">
+      <div>
+        <h2>Contáctanos</h2>
+        <p class="muted">Para pedidos, antojos o eventos, comunícate por teléfono o WhatsApp. Haz tu reservación con mínimo 3 días de anticipación. Para confirmar la orden se requiere un abono del 50%.</p>
+        <ul class="contact">
+          <li class="phones"><strong>Teléfonos:</strong> <a class="phone" href="tel:+19547446235">+1 954 744 6235</a> <a class="phone" href="tel:+19376832333">+1 937 683 2333</a></li>
+        </ul>
+        <ul class="checks">
+          <li>Entregas del día domingo hasta las 9:00 a.m.</li>
+          <li>Todas las entregas en mi domicilio.</li>
+          <li>Atendemos antojos y eventos, ¡escríbenos ya!</li>
+        </ul>
+        <div class="cta-row">
+          <a href="tel:+19547446235" class="btn btn--accent">Llamar +1 954 744 6235</a>
+          <a href="https://wa.me/19547446235" class="btn btn--ghost" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== Footer ===== -->
+  <footer id="footer" class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#" class="brand brand--footer">
+          <span class="brand-dot"></span>
+          <span class="brand-name">Azucár<span class="brand-accent">Bakery</span></span>
+        </a>
+        <p class="muted small">Repostería artesanal con envío en la ciudad.</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p class="muted small">© <span id="year"></span> Azucár Bakery. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
